@@ -1,0 +1,32 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "Intellecthon",
+    "Aviskaar",
+    "AVISHKAAR",
+    "Makerfest",
+    "Sagar",
+    "Chhetri",
+    "MERN",
+    "hackathons",
+    "Ignitron",
+    "EduCatch"
+  ],
+  "dictionaries": [
+    ".cspell-dictionary"
+  ],
+  "dictionaryDefinitions": [
+    {
+      "name": ".cspell-dictionary",
+      "path": "./.cspell-dictionary.txt"
+    }
+  ],
+  "ignoreWords": [
+    "cspellrc"
+  ],
+  "ignorePaths": [
+    ".cspellrc.json"
+  ],
+  "import": []
+}
