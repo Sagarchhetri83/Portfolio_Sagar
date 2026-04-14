@@ -23,7 +23,7 @@
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 | | |
 |---|---|
