@@ -35,21 +35,21 @@ const experiences = [
 
 export default function ExperienceSection() {
     return (
-        <section className="relative pt-32 pb-12 px-6 md:px-12 bg-[#f8fafc]">
+        <section className="relative pt-16 sm:pt-24 md:pt-32 pb-8 sm:pb-12 px-4 sm:px-6 md:px-12 bg-[#f8fafc]">
 
             {/* BIG FADED TITLE */}
-            <div className="absolute top-6 md:top-10 w-full flex justify-center pointer-events-none">
-                <h2 className="text-[60px] md:text-[90px] font-bold text-slate-300 tracking-tight">
+            <div className="absolute top-4 sm:top-6 md:top-10 w-full flex justify-center pointer-events-none overflow-hidden">
+                <h2 className="text-4xl sm:text-6xl md:text-[90px] font-bold text-slate-300 tracking-tight">
                     EXPERIENCE
                 </h2>
             </div>
 
-            <div className="max-w-6xl mx-auto relative z-10 mt-24 md:mt-32 space-y-28">
+            <div className="max-w-6xl mx-auto relative z-10 mt-16 sm:mt-24 md:mt-32 space-y-12 sm:space-y-20 md:space-y-28">
 
                 {experiences.map((exp, idx) => (
                     <motion.div
                         key={idx}
-                        className="grid md:grid-cols-[40%_60%] gap-12 items-start"
+                        className="grid grid-cols-1 md:grid-cols-[40%_60%] gap-8 md:gap-12 items-start"
                         initial={{ opacity: 0, y: 60 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.7, ease: "easeOut" }}
@@ -58,11 +58,11 @@ export default function ExperienceSection() {
 
                         {/* LEFT SIDE */}
                         <div>
-                            <h3 className="text-2xl md:text-3xl font-semibold text-[#0f172a]">
+                            <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold text-[#0f172a]">
                                 {exp.company}
                             </h3>
 
-                            <div className="mt-3 text-xs md:text-sm text-slate-400 leading-relaxed">
+                            <div className="mt-2 sm:mt-3 text-[11px] sm:text-xs md:text-sm text-slate-400 leading-relaxed space-y-1">
                                 <p>{exp.duration}</p>
                                 <p>{exp.location}</p>
                             </div>
@@ -70,29 +70,29 @@ export default function ExperienceSection() {
 
                         {/* RIGHT SIDE */}
                         <div>
-                            <h4 className="text-lg font-semibold text-[#0f172a]">
+                            <h4 className="text-base sm:text-lg md:text-lg font-semibold text-[#0f172a]">
                                 {exp.role}
                             </h4>
 
-                            <p className="mt-4 text-[15px] text-slate-900 leading-relaxed max-w-xl">
+                            <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-[15px] text-slate-900 leading-relaxed">
                                 {exp.description}
                             </p>
 
                             {/* BULLETS */}
-                            <ul className="mt-6 space-y-0">
+                            <ul className="mt-4 sm:mt-6 space-y-1 sm:space-y-0">
                                 {exp.points.map((point, i) => (
                                     <li
                                         key={i}
-                                        className="flex text-[15px] text-slate-900"
+                                        className="flex text-xs sm:text-sm md:text-[15px] text-slate-900"
                                     >
-                                        <span className="mr-3 text-slate-900">▪</span>
-                                        {point}
+                                        <span className="mr-2 sm:mr-3 flex-shrink-0">▪</span>
+                                        <span>{point}</span>
                                     </li>
                                 ))}
                             </ul>
 
                             {/* TECHNOLOGIES LINE */}
-                            <p className="mt-8 text-[14px] text-slate-900">
+                            <p className="mt-6 sm:mt-8 text-[12px] sm:text-sm md:text-[14px] text-slate-900">
                                 <span className="font-semibold">Technologies:</span> {exp.tech}
                             </p>
                         </div>

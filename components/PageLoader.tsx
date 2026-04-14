@@ -97,7 +97,7 @@ export default function PageLoader() {
 
                 {/* ── Counter ── */}
                 <motion.div
-                    className="fixed bottom-10 right-10 z-30 pointer-events-none select-none"
+                    className="fixed bottom-4 sm:bottom-6 md:bottom-10 right-4 sm:right-6 md:right-10 z-30 pointer-events-none select-none"
                     animate={
                         phase === "splitting"
                             ? { opacity: 0, transition: { duration: 0.3 } }

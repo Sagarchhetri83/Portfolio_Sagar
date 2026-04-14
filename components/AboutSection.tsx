@@ -168,15 +168,15 @@ export default function AboutSection() {
 
             {/* Sticky inner — stays pinned to viewport while user scrolls through 300vh */}
             <div className="sticky top-0 h-screen overflow-hidden bg-white flex items-center">
-                <div className="w-full px-4 lg:px-6 max-w-6xl lg:mx-0 lg:ml-6 mx-auto">
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center lg:place-items-stretch">
+                <div className="w-full px-4 sm:px-6 lg:px-6 max-w-6xl lg:mx-0 lg:ml-6 mx-auto">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 items-center lg:place-items-stretch">
 
                         {/* ── Left: Text ── */}
                         <motion.div
                             initial={{ opacity: 0, x: -30 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.8 }}
-                            className="space-y-7 lg:pr-8"
+                            className="space-y-5 sm:space-y-6 lg:space-y-7 lg:pr-8"
                         >
                             <div className="space-y-2">
                                 <motion.div
@@ -184,17 +184,17 @@ export default function AboutSection() {
                                     whileInView={{ opacity: 1, y: 0 }}
                                     transition={{ duration: 0.5 }}
                                 >
-                                    <span className="text-sm font-semibold tracking-[0.2em] uppercase text-black ml-2">About</span>
+                                    <span className="text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-black ml-2">About</span>
                                 </motion.div>
 
-                                <h2 className="text-[18px] sm:text-2xl md:text-3xl lg:text-[38px] font-heading font-bold leading-[1.15] tracking-tight text-left">
-                                    <span className="block whitespace-nowrap">Turning Vision into <span className="text-[#B91C1C]">Interactive</span>,</span>
+                                <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[38px] font-heading font-bold leading-[1.15] tracking-tight text-left">
+                                    <span className="block">Turning Vision into <span className="text-[#B91C1C]">Interactive</span>,</span>
                                     <span className="block"><span className="text-[#B91C1C]">Dynamic</span>, and <span className="text-[#B91C1C]">Scalable</span></span>
                                     <span className="block">Website.</span>
                                 </h2>
                             </div>
 
-                            <div className="space-y-5 text-[15px] font-normal leading-7 text-neutral-700 max-w-xl">
+                            <div className="space-y-4 sm:space-y-5 text-sm sm:text-base md:text-[15px] font-normal leading-6 sm:leading-7 text-neutral-700 max-w-xl">
                                 <p>Hi, I'm Sagar Chhetri Full-Stack Developer and Cybersecurity student based in India. I build secure, scalable, and visually engaging digital solutions by combining design with solid engineering.</p>
                                 <p>I specialize in modern web applications using React, Next.js, and the MERN stack, with a strong focus on performance, user experience, and system architecture.</p>
                                 <p>I've led teams to win national-level hackathons, including Ignitron 2K25 and Intellecthon, and secured 2nd Runner-Up at AVISHKAAR '25, strengthening my skills in rapid problem-solving and execution.</p>
@@ -208,13 +208,13 @@ export default function AboutSection() {
                                 initial={{ opacity: 0, y: 10 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 transition={{ duration: 0.5 }}
-                                className="mb-4"
+                                className="mb-3 sm:mb-4"
                             >
-                                <span className="text-sm font-semibold tracking-[0.2em] uppercase text-black">Achievements</span>
+                                <span className="text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-black">Achievements</span>
                             </motion.div>
 
                             {/* Card deck container */}
-                            <div className="relative w-full h-[320px] sm:h-[380px] lg:h-[420px] flex items-center justify-center">
+                            <div className="relative w-full h-[280px] sm:h-[320px] md:h-[380px] lg:h-[420px] flex items-center justify-center">
                                 {achievements.map((item, i) => (
                                     <AchievementCard
                                         key={i}
