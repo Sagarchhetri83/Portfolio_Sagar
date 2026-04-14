@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ Sagar Chhetri — Portfolio
+#  Sagar Chhetri — Portfolio
 
 ### Full-Stack Developer · Cybersecurity Enthusiast · Startup Founder
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category | Technology |
 |---|---|
